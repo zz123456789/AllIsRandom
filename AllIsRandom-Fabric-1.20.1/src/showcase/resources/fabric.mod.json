@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "all_is_random_showcase",
+  "version": "1.0.0",
+  "name": "All Is Random Gallery Capture",
+  "environment": "client",
+  "entrypoints": {"client": ["com.allisrandom.showcase.GalleryCapture"]},
+  "mixins": ["all_is_random_showcase.mixins.json"]
+}

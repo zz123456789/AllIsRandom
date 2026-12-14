@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "all_is_random_gametest",
+  "version": "1.0.0",
+  "name": "All Is Random Regression Tests",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": ["com.allisrandom.test.RegressionTests"]
+  }
+}

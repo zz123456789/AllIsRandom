@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "all_is_random:item/random_pickaxe"
-  }
-}

@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "all_is_random",
+	"version": "${version}",
+	"name": "All Is Random",
+	"description": "All Is Random - a chaotic Fabric mod for Minecraft 1.20.1. Right-click the Random Giver for a random item, or turn blocks, mobs, music, loot and more into one big lottery.",
+	"authors": [
+		"AllIsRandom"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.allisrandom.AllIsRandom"
+		],
+		"client": [
+			"com.allisrandom.client.AllIsRandomFabricClient"
+		]
+	},
+	"mixins": [
+		"all_is_random.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

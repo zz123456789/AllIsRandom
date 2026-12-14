@@ -1,0 +1,32 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+run-gametest/
+
+# Files from Forge MDK
+forge*changelog.txt
+forge-*.zip
+
+# Local working files
+素材库/
+错误报告/
+mcmodsrepo/

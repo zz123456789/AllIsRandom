@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.allisrandom.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "all_is_random.refmap.json",
+  "mixins": ["ChunkMapInvoker", "ServerLevelMixin", "ServerPlayerMixin", "ServerPlayMixin"],
+  "client": ["ClientLevelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

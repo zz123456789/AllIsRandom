@@ -1,31 +1,39 @@
-# eclipse
-bin
-*.launch
-.settings
-.metadata
-.classpath
-.project
+# Build output and development worlds
+.gradle/
+build/
+classes/
+bin/
+out/
+run/
+run-gametest/
+run-*/
+repo/
+mcmodsrepo/
+**/src/generated/**/.cache/
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+*.zip
+/verification/
+/publishing/
 
-# idea
-out
+# Local IDE and machine settings
+.idea/
+.vscode/
+.settings/
+.metadata/
+.project
+.classpath
+*.iml
 *.ipr
 *.iws
-*.iml
-.idea
-
-# gradle
-build
-.gradle
-
-# other
-eclipse
-run
-
-# Files from Forge MDK
-forge*changelog.txt
-forge-*.zip
-
-# Local working files
-素材库/
-错误报告/
-mcmodsrepo/
+*.launch
+.DS_Store
+Thumbs.db
+local.properties
+.env
+.env.*
+*.jks
+*.pem
+*.log
+*.hprof
+*.jfr

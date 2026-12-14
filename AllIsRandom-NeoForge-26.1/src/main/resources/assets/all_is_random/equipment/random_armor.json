@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "all_is_random:random_armor" }],
+    "humanoid_leggings": [{ "texture": "all_is_random:random_armor" }],
+    "humanoid_baby": [{ "texture": "all_is_random:random_armor" }]
+  }
+}
